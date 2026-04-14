@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "name": "Supplements & Integrative Medicine",
+  "files": [
+    {
+      "path": "adults/evidence-reviews/sources/2026-04-14-supplement-drug-interactions.md",
+      "sha256": "3ec7ff9f05011a1dab6208d12d501f672ad5691dc3e42d0986c1f0b76176ae24"
+    },
+    {
+      "path": "adults/evidence-reviews/sources/2026-04-14-supplement-quality-testing.md",
+      "sha256": "4c4d2416d4ed8112bc2e81f2510fbc5da9303966649c08eb7a31b3cf9c4c913e"
+    },
+    {
+      "path": "adults/evidence-reviews/sources/2026-04-14-supplements-that-dont-work.md",
+      "sha256": "53b379d6080d6b041a2013dd07fffd33de495745abcd8eaeb6abe216a89ec468"
+    },
+    {
+      "path": "adults/herbal-supplements/sources/2026-04-14-ashwagandha.md",
+      "sha256": "41d98049385206c61f11e4c0e7f0272b9962f7588516fafde35c2a7f5730bce9"
+    },
+    {
+      "path": "adults/herbal-supplements/sources/2026-04-14-berberine.md",
+      "sha256": "06c149f53e0cfe7d7eb40e65be786f12283beb93ee4108300112fdc0eaa894e1"
+    },
+    {
+      "path": "adults/herbal-supplements/sources/2026-04-14-milk-thistle.md",
+      "sha256": "480add4d1d04d2311970f9e18ec18047a0185415efeb994b8089d399b7767960"
+    },
+    {
+      "path": "adults/herbal-supplements/sources/2026-04-14-rhodiola-rosea.md",
+      "sha256": "c8e5478577199d58ee9da3b15fde384f014f7cb862ec3e81e981e549e4a1b64c"
+    },
+    {
+      "path": "adults/herbal-supplements/sources/2026-04-14-saw-palmetto.md",
+      "sha256": "8869690edff3066452f3b8fa9738eb324c3e5e528a91978d84efe115b2f9a065"
+    },
+    {
+      "path": "adults/herbal-supplements/sources/2026-04-14-turmeric-curcumin.md",
+      "sha256": "91d0370189e35ade23101c0beed691c0ee3027ee87325eb6f4c20be8a3aecdae"
+    },
+    {
+      "path": "adults/integrative-therapies/sources/2026-04-14-acupuncture-evidence.md",
+      "sha256": "8ff510fe20f2ce942052fd58d2c65723c144b26675f42ed2e6755bdab7538380"
+    },
+    {
+      "path": "adults/integrative-therapies/sources/2026-04-14-chiropractic-evidence.md",
+      "sha256": "eab2fb8b387f18737e65105f96b6dd70d11274294cc116ad18023db504036952"
+    },
+    {
+      "path": "adults/integrative-therapies/sources/2026-04-14-meditation-clinical-evidence.md",
+      "sha256": "75b89999e1674e4bd6402f50ffe72a0ff7b5969cc5274aa5287c9e54396d4105"
+    },
+    {
+      "path": "adults/sports-supplements/sources/2026-04-14-caffeine-performance.md",
+      "sha256": "8b931830452e09813b4cc599fd091578b68ed6f56dd70de1ed21e8718cbc4169"
+    },
+    {
+      "path": "adults/sports-supplements/sources/2026-04-14-creatine-monohydrate.md",
+      "sha256": "aafaafd155a6947ec5b717899e66368e66269dcfd322d3c6ed93c5ce5b432910"
+    },
+    {
+      "path": "adults/sports-supplements/sources/2026-04-14-electrolyte-supplementation.md",
+      "sha256": "ae491069f76d0181be4c1b10e0dfc9348901b9cdad1adde4a70b78fc8d5acdf3"
+    },
+    {
+      "path": "adults/sports-supplements/sources/2026-04-14-protein-supplements.md",
+      "sha256": "72afd680ee33659234d75d59d568762a09dae856ce675a33360cac9e6970e548"
+    },
+    {
+      "path": "adults/vitamins-minerals/sources/2026-04-14-iron-supplementation.md",
+      "sha256": "206d39a088989384f149a720cfd9bea9ab6275da6a0c148714449aefb0ef6221"
+    },
+    {
+      "path": "adults/vitamins-minerals/sources/2026-04-14-magnesium-supplementation.md",
+      "sha256": "ffcfaf6582e9b4df99da05b7ba5e8582e45cbd3b310b8021055e9aa41eeb1657"
+    },
+    {
+      "path": "adults/vitamins-minerals/sources/2026-04-14-omega3-fish-oil.md",
+      "sha256": "c04e6471494dca99ad914dfff4e4d961438fa265c747809f61e0e07a05b5cf9a"
+    },
+    {
+      "path": "adults/vitamins-minerals/sources/2026-04-14-vitamin-b12-supplementation.md",
+      "sha256": "9d6bb8ca0ef876fcbb2a0ef0a0ae364c3751bde602eb7d344534fb67e400db6b"
+    },
+    {
+      "path": "adults/vitamins-minerals/sources/2026-04-14-vitamin-d-supplementation.md",
+      "sha256": "90b8657d07ffa3a363befc64110722fb97f2cfa7eefc9eef68bfbf28f437b912"
+    },
+    {
+      "path": "adults/vitamins-minerals/sources/2026-04-14-zinc-supplementation.md",
+      "sha256": "69a5bd3832c06a75938651dc9289a0564035219685d640c194087b658e423a1d"
+    }
+  ]
+}
